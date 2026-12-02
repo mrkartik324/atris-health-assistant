@@ -1,0 +1,6 @@
+flask
+flask-cors
+requests
+pandas
+gTTS
+playsound==1.2.2

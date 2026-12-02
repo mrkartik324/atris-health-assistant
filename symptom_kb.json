@@ -1,0 +1,174 @@
+{
+  "cold": {
+    "causes": ["Viral infection", "Allergy", "Dry air"],
+    "precautions": ["Wash hands regularly", "Avoid cold exposure", "Stay hydrated"],
+    "home_remedies": ["Ginger tea", "Steam inhalation", "Honey with warm water"]
+  },
+  "cough": {
+    "causes": ["Viral infection", "Allergy", "Asthma"],
+    "precautions": ["Avoid smoke", "Use a humidifier", "Stay hydrated"],
+    "home_remedies": ["Honey", "Ginger tea", "Saltwater gargle"]
+  },
+  "vomiting": {
+    "causes": ["Food poisoning", "Viral infection", "Motion sickness"],
+    "precautions": ["Drink fluids", "Eat light foods", "Avoid strong odors"],
+    "home_remedies": ["Ginger tea", "Mint tea", "Chamomile tea"]
+  },
+  "fever": {
+    "causes": ["Viral infection", "Bacterial infection", "Heat exposure"],
+    "precautions": ["Rest", "Stay hydrated", "Monitor temperature regularly"],
+    "home_remedies": ["Drink water with lemon", "Cool compress", "Herbal teas"]
+  },
+  "headache": {
+    "causes": ["Tension", "Dehydration", "Eye strain"],
+    "precautions": ["Rest eyes", "Stay hydrated", "Avoid loud noise"],
+    "home_remedies": ["Peppermint oil", "Warm compress", "Relaxation techniques"]
+  },
+  "diarrhea": {
+    "causes": ["Food poisoning", "Viral infection", "Medication side effects"],
+    "precautions": ["Stay hydrated", "Eat light foods", "Avoid dairy"],
+    "home_remedies": ["Oral rehydration solution", "Banana", "Boiled rice"]
+  },
+  "sore throat": {
+    "causes": ["Viral infection", "Bacterial infection", "Allergy"],
+    "precautions": ["Avoid smoke", "Stay hydrated", "Gargle with salt water"],
+    "home_remedies": ["Warm saltwater gargle", "Honey and lemon tea", "Chamomile tea"]
+  },
+  "fatigue": {
+    "causes": ["Lack of sleep", "Stress", "Anemia"],
+    "precautions": ["Get enough rest", "Eat balanced meals", "Exercise moderately"],
+    "home_remedies": ["Green tea", "Nuts and fruits", "Short naps"]
+  },
+  "body ache": {
+    "causes": ["Viral infection", "Physical exertion", "Inflammation"],
+    "precautions": ["Rest", "Light stretching", "Hydration"],
+    "home_remedies": ["Warm bath", "Ginger tea", "Turmeric milk"]
+  },
+  "nausea": {
+    "causes": ["Motion sickness", "Pregnancy", "Food poisoning"],
+    "precautions": ["Avoid strong odors", "Eat small meals", "Stay hydrated"],
+    "home_remedies": ["Ginger tea", "Peppermint tea", "Lemon water"]
+  },
+  "back pain": {
+    "causes": ["Muscle strain", "Poor posture", "Injury"],
+    "precautions": ["Maintain posture", "Stretch regularly", "Avoid heavy lifting"],
+    "home_remedies": ["Warm compress", "Yoga stretches", "Massage"]
+  },
+  "allergy": {
+    "causes": ["Pollen", "Dust", "Food allergy"],
+    "precautions": ["Avoid allergens", "Keep environment clean", "Use air filters"],
+    "home_remedies": ["Steam inhalation", "Honey", "Local antihistamine creams"]
+  },
+  "constipation": {
+    "causes": ["Low fiber diet", "Dehydration", "Lack of exercise"],
+    "precautions": ["Increase fiber intake", "Drink water", "Exercise regularly"],
+    "home_remedies": ["Prune juice", "Warm water", "High fiber foods"]
+  },
+  "insomnia": {
+    "causes": ["Stress", "Caffeine", "Medical conditions"],
+    "precautions": ["Avoid screen before bed", "Regular sleep schedule", "Relaxation techniques"],
+    "home_remedies": ["Chamomile tea", "Meditation", "Warm bath"]
+  },
+  "anxiety": {
+    "causes": ["Stress", "Trauma", "Caffeine"],
+    "precautions": ["Limit caffeine", "Exercise regularly", "Talk therapy"],
+    "home_remedies": ["Meditation", "Breathing exercises", "Herbal teas"]
+  },
+  "depression": {
+    "causes": ["Chemical imbalance", "Stress", "Trauma"],
+    "precautions": ["Seek professional help", "Exercise", "Social support"],
+    "home_remedies": ["Yoga", "Mindfulness", "Nature walks"]
+  },
+  "rash": {
+    "causes": ["Allergy", "Infection", "Irritants"],
+    "precautions": ["Avoid irritants", "Keep area clean", "Use mild soap"],
+    "home_remedies": ["Aloe vera", "Oatmeal bath", "Cold compress"]
+  },
+  "acidity": {
+    "causes": ["Spicy food", "Stress", "Overeating"],
+    "precautions": ["Avoid spicy food", "Eat small meals", "Stay upright after eating"],
+    "home_remedies": ["Aloe vera juice", "Fennel seeds", "Ginger tea"]
+  },
+  "phenylketonuria": {
+    "causes": ["Inherited genetic mutation in the PAH gene leading to phenylalanine buildup"],
+    "precautions": ["Regular blood tests for phenylalanine levels", "Follow strict low-protein diet", "Avoid high-phenylalanine foods like meat, dairy, nuts"],
+    "home_remedies": ["PKU formula supplementation", "Healthy low-protein diet", "Routine medical monitoring"],
+    "medicines": ["Medical formulas low in phenylalanine"]
+  },
+  "sickle cell": {
+    "causes": ["Inherited mutation in the HBB gene causing abnormal hemoglobin S"],
+    "precautions": ["Avoid extreme temperatures", "Stay hydrated", "Regular check-ups for organ function"],
+    "home_remedies": ["Maintain hydration", "Avoid high altitudes", "Manage pain with warm compresses"],
+    "medicines": ["Hydroxyurea", "Pain relievers like Acetaminophen or Ibuprofen", "Folic acid supplements"]
+  },
+  "hemophilia": {
+    "causes": ["Inherited deficiency of clotting factors (Factor VIII or IX)"],
+    "precautions": ["Avoid injury", "Regular monitoring of clotting factor levels", "Use protective gear"],
+    "home_remedies": ["Ice packs for minor bleeding", "Avoid medications that worsen bleeding such as aspirin"],
+    "medicines": ["Clotting factor concentrates", "Desmopressin (for mild Hemophilia A)"]
+  },
+  "leukemia": {
+    "causes": ["Abnormal proliferation of white blood cells", "Genetic mutations or exposure to radiation/chemicals"],
+    "precautions": ["Avoid infections", "Frequent medical monitoring", "Maintain healthy lifestyle"],
+    "home_remedies": ["Nutritious diet", "Adequate rest", "Avoid exposure to infections"],
+    "medicines": ["Chemotherapy drugs", "Targeted therapy drugs", "Bone marrow transplant in severe cases"]
+  },
+  "thalassemia": {
+    "causes": ["Inherited mutation in HBB gene leading to reduced hemoglobin production"],
+    "precautions": ["Avoid iron overload", "Regular blood transfusions if severe", "Monitor heart and liver health"],
+    "home_remedies": ["Balanced diet with folate-rich foods", "Regular medical monitoring"],
+    "medicines": ["Folic acid supplements", "Blood transfusions", "Iron chelation therapy"]
+  },
+  "snake bite": {
+    "causes": ["Venom injection from snake fangs", "Contact with venomous species like cobra, viper, or krait"],
+    "precautions": [
+      "Do not attempt to suck out venom",
+      "Keep the victim still and calm",
+      "Keep the bitten limb immobilized at or below heart level",
+      "Avoid applying ice or tourniquet",
+      "Get emergency medical help immediately"
+    ],
+    "home_remedies": [
+      "There are no effective home remedies for snake bite",
+      "Keep calm, limit movement, and reach hospital quickly"
+    ]
+  },
+  "scorpion sting": {
+    "causes": ["Venom injection from scorpion tail sting"],
+    "precautions": [
+      "Wash the area with soap and water",
+      "Apply a cool compress to reduce pain",
+      "Avoid cutting or sucking the wound",
+      "Seek medical care immediately"
+    ],
+    "home_remedies": [
+      "Apply ice packs to reduce swelling",
+      "Take paracetamol for pain until medical help arrives"
+    ]
+  },
+  "dog bite": {
+    "causes": ["Rabies virus transmission through dog saliva"],
+    "precautions": [
+      "Wash wound with soap and running water for 15 minutes",
+      "Apply antiseptic",
+      "Consult doctor for rabies vaccination",
+      "Avoid bandaging tightly"
+    ],
+    "home_remedies": [
+      "Keep wound clean and dry",
+      "Apply turmeric or neem paste (temporary antiseptic)"
+    ]
+  },
+  "bee sting": {
+    "causes": ["Venom injection through bee sting"],
+    "precautions": [
+      "Remove the sting carefully",
+      "Wash area with soap and water",
+      "Apply ice pack to reduce swelling"
+    ],
+    "home_remedies": [
+      "Apply a paste of baking soda and water",
+      "Use aloe vera gel to soothe the area"
+    ]
+  }
+}

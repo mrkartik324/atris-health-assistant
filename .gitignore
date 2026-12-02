@@ -1,0 +1,28 @@
+# Virtual environment (never upload)
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+*.key
+
+# Temporary audio created by gTTS
+temp_*.mp3
+*.mp3
+
+# Large audio files (remove this line if your .wav files are small and needed)
+*.wav
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.fernet_key
+*.key
+drug-drugsfda-0001-of-0001.json
